@@ -1,0 +1,4 @@
+2026-04-15 16:23:53,311 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:23:56,782 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 16:23:58,981 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:24:02,104 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt

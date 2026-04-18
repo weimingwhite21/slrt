@@ -1,0 +1,7 @@
+2026-01-04 10:47:37,709 Train S3D backbone from scratch
+2026-01-04 10:47:37,743 Train S3D backbone from scratch
+2026-01-04 10:47:38,685 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-01-04 10:47:39,413 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-01-04 10:47:40,094 # Total parameters = 108026188
+2026-01-04 10:47:40,095 # Total trainable parameters = 107987852
+2026-01-04 10:47:42,078 Total #=79

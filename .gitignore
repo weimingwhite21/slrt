@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime outputs
+outputs/
+
+# Large models/checkpoints/artifacts (keep code only for demo backup)
+SLRT_v1/pretrained_models/
+SLRT_v1/results/**/ckpts/
+SLRT_v1/results/**/extract_feature/
+SLRT_v1/results/**/tensorboard/
+SLRT_v1/results/**/*.pkl
+SLRT_v1/results/**/*.pt
+SLRT_v1/results/**/*.pth
+SLRT_v1/results/**/*.tar
+
+# OS
+Thumbs.db
+Desktop.ini

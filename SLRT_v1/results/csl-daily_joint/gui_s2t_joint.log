@@ -1,0 +1,4 @@
+2026-04-15 16:22:11,476 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:22:12,864 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:22:14,087 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:22:14,105 <si> not in gls2embed, set fc to zero

@@ -1,0 +1,260 @@
+2026-04-15 16:21:25,919 Train S3D backbone from scratch
+2026-04-15 16:21:25,964 Train S3D backbone from scratch
+2026-04-15 16:21:27,876 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:21:29,151 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 16:25:06,105 Train S3D backbone from scratch
+2026-04-15 16:25:06,148 Train S3D backbone from scratch
+2026-04-15 16:25:08,543 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:25:10,215 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 16:27:28,636 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:27:29,682 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:27:30,667 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:27:30,694 <si> not in gls2embed, set fc to zero
+2026-04-15 16:28:56,686 Train S3D backbone from scratch
+2026-04-15 16:28:56,735 Train S3D backbone from scratch
+2026-04-15 16:28:58,532 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:28:59,836 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 16:29:02,225 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:29:02,762 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:29:03,177 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:29:03,192 <si> not in gls2embed, set fc to zero
+2026-04-15 16:29:06,169 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:29:06,652 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:29:07,141 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:29:07,174 <si> not in gls2embed, set fc to zero
+2026-04-15 16:29:09,945 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:29:10,372 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:29:10,890 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:29:10,924 <si> not in gls2embed, set fc to zero
+2026-04-15 16:29:14,188 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:29:15,774 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 16:29:17,474 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:29:19,304 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 16:30:20,846 Train S3D backbone from scratch
+2026-04-15 16:30:20,892 Train S3D backbone from scratch
+2026-04-15 16:30:22,132 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:30:22,786 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 16:30:25,088 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:30:25,675 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:30:26,539 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:30:26,569 <si> not in gls2embed, set fc to zero
+2026-04-15 16:30:30,594 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:30:31,276 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:30:31,709 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:30:31,723 <si> not in gls2embed, set fc to zero
+2026-04-15 16:30:35,435 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:30:36,074 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:30:36,637 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 16:30:36,661 <si> not in gls2embed, set fc to zero
+2026-04-15 16:30:40,292 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 16:30:41,642 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 16:30:43,022 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 16:30:44,602 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 17:24:00,889 Train S3D backbone from scratch
+2026-04-15 17:24:00,945 Train S3D backbone from scratch
+2026-04-15 17:24:02,119 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 17:24:02,890 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 17:38:05,059 Train S3D backbone from scratch
+2026-04-15 17:38:05,094 Train S3D backbone from scratch
+2026-04-15 17:38:06,101 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 17:38:06,900 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 17:42:51,652 Train S3D backbone from scratch
+2026-04-15 17:42:51,692 Train S3D backbone from scratch
+2026-04-15 17:42:52,734 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 17:42:53,612 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 17:42:55,393 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:42:57,682 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:42:58,472 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:42:58,504 <si> not in gls2embed, set fc to zero
+2026-04-15 17:43:01,429 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:43:03,466 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:43:03,947 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:43:03,963 <si> not in gls2embed, set fc to zero
+2026-04-15 17:43:06,567 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:43:08,482 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:43:08,899 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:43:08,923 <si> not in gls2embed, set fc to zero
+2026-04-15 17:43:11,581 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:43:14,591 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 17:43:17,705 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 17:43:20,877 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 17:56:33,601 Train S3D backbone from scratch
+2026-04-15 17:56:33,637 Train S3D backbone from scratch
+2026-04-15 17:56:34,893 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 17:56:35,586 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 17:56:38,432 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:56:40,419 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:56:41,135 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:56:41,150 <si> not in gls2embed, set fc to zero
+2026-04-15 17:56:43,686 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:56:45,713 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:56:46,237 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:56:46,250 <si> not in gls2embed, set fc to zero
+2026-04-15 17:56:49,001 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:56:50,888 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:56:51,273 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 17:56:51,290 <si> not in gls2embed, set fc to zero
+2026-04-15 17:56:53,974 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 17:56:56,988 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 17:57:00,007 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 17:57:03,137 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 18:02:05,048 Train S3D backbone from scratch
+2026-04-15 18:02:05,085 Train S3D backbone from scratch
+2026-04-15 18:02:06,265 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 18:02:06,842 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 18:02:09,444 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:02:11,218 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:02:11,917 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:02:11,930 <si> not in gls2embed, set fc to zero
+2026-04-15 18:02:14,718 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:02:16,484 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:02:16,858 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:02:16,870 <si> not in gls2embed, set fc to zero
+2026-04-15 18:02:19,695 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:02:21,532 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:02:21,890 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:02:21,905 <si> not in gls2embed, set fc to zero
+2026-04-15 18:02:24,475 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:02:27,339 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 18:02:30,233 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 18:02:33,182 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 18:39:33,759 Train S3D backbone from scratch
+2026-04-15 18:39:33,790 Train S3D backbone from scratch
+2026-04-15 18:39:35,100 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 18:39:35,697 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 18:39:38,342 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:39:40,210 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:39:40,943 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:39:40,967 <si> not in gls2embed, set fc to zero
+2026-04-15 18:39:43,965 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:39:45,908 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:39:46,369 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:39:46,384 <si> not in gls2embed, set fc to zero
+2026-04-15 18:39:49,002 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:39:50,912 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:39:51,320 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 18:39:51,334 <si> not in gls2embed, set fc to zero
+2026-04-15 18:39:54,391 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 18:39:57,488 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 18:40:00,561 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 18:40:03,817 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:07:02,958 Train S3D backbone from scratch
+2026-04-15 19:07:02,997 Train S3D backbone from scratch
+2026-04-15 19:07:03,889 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:07:04,552 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:07:06,469 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:07:08,188 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:07:08,993 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:07:09,005 <si> not in gls2embed, set fc to zero
+2026-04-15 19:07:11,516 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:07:13,581 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:07:14,015 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:07:14,031 <si> not in gls2embed, set fc to zero
+2026-04-15 19:07:16,531 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:07:18,460 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:07:18,799 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:07:18,815 <si> not in gls2embed, set fc to zero
+2026-04-15 19:07:21,727 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:07:24,830 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 19:07:27,989 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:07:31,082 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:21:55,064 Train S3D backbone from scratch
+2026-04-15 19:21:55,099 Train S3D backbone from scratch
+2026-04-15 19:21:56,287 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:21:56,902 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:21:58,901 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:22:00,527 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:22:01,225 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:22:01,241 <si> not in gls2embed, set fc to zero
+2026-04-15 19:22:04,477 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:22:06,548 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:22:07,033 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:22:07,051 <si> not in gls2embed, set fc to zero
+2026-04-15 19:22:09,832 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:22:11,740 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:22:12,108 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:22:12,125 <si> not in gls2embed, set fc to zero
+2026-04-15 19:22:14,660 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:22:17,701 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 19:22:20,685 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:22:23,794 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:33:28,733 Train S3D backbone from scratch
+2026-04-15 19:33:28,770 Train S3D backbone from scratch
+2026-04-15 19:33:29,970 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:33:30,568 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:33:33,031 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:33:34,821 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:33:35,463 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:33:35,476 <si> not in gls2embed, set fc to zero
+2026-04-15 19:33:37,977 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:33:39,876 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:33:40,294 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:33:40,308 <si> not in gls2embed, set fc to zero
+2026-04-15 19:33:42,878 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:33:44,795 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:33:45,137 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:33:45,154 <si> not in gls2embed, set fc to zero
+2026-04-15 19:33:47,976 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:33:50,861 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 19:33:53,725 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:33:56,674 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:47:06,342 Train S3D backbone from scratch
+2026-04-15 19:47:06,381 Train S3D backbone from scratch
+2026-04-15 19:47:07,625 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:47:08,234 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 19:47:10,620 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:47:12,431 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:47:13,164 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:47:13,178 <si> not in gls2embed, set fc to zero
+2026-04-15 19:47:15,762 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:47:17,687 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:47:18,010 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:47:18,024 <si> not in gls2embed, set fc to zero
+2026-04-15 19:47:20,451 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:47:22,294 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:47:22,691 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 19:47:22,708 <si> not in gls2embed, set fc to zero
+2026-04-15 19:47:25,200 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 19:47:28,247 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 19:47:31,351 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 19:47:34,581 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 20:36:09,549 Train S3D backbone from scratch
+2026-04-15 20:36:09,586 Train S3D backbone from scratch
+2026-04-15 20:36:10,863 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 20:36:11,832 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 20:36:14,679 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:36:16,808 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:36:17,614 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:36:17,633 <si> not in gls2embed, set fc to zero
+2026-04-15 20:36:19,637 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:36:21,509 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:36:21,918 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:36:21,931 <si> not in gls2embed, set fc to zero
+2026-04-15 20:36:24,226 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:36:26,106 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:36:26,473 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:36:26,486 <si> not in gls2embed, set fc to zero
+2026-04-15 20:36:28,499 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:36:31,347 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 20:36:34,222 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 20:36:37,313 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 20:49:44,899 Train S3D backbone from scratch
+2026-04-15 20:49:44,934 Train S3D backbone from scratch
+2026-04-15 20:49:46,185 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 20:49:47,497 Load visual_backbone_twostream.pose_stream and visual_head for pose from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt
+2026-04-15 20:49:49,754 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:49:51,746 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:49:52,518 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:49:52,531 <si> not in gls2embed, set fc to zero
+2026-04-15 20:49:55,002 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:49:56,829 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:49:57,265 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:49:57,278 <si> not in gls2embed, set fc to zero
+2026-04-15 20:49:59,774 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:50:01,609 gloss2embed_file D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:50:02,189 Initialize gloss embedding from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh\gloss_embeddings.bin
+2026-04-15 20:50:02,202 <si> not in gls2embed, set fc to zero
+2026-04-15 20:50:04,435 Initialize translation network from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\pretrained_models\mBart_zh
+2026-04-15 20:50:07,369 Load Translation Network 0 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_joint\ckpts\best.ckpt
+2026-04-15 20:50:10,302 Load Translation Network 1 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_video\ckpts\best.ckpt
+2026-04-15 20:50:13,489 Load Translation Network 2 from D:\Erenshkigal\SLRT-main\TwoStreamNetwork\results\csl-daily_keypoint\ckpts\best.ckpt

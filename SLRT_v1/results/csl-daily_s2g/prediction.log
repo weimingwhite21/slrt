@@ -1,0 +1,54 @@
+2026-01-04 10:47:52,996 Train S3D backbone from scratch
+2026-01-04 10:47:53,029 Train S3D backbone from scratch
+2026-01-04 10:47:53,852 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-01-04 10:47:54,459 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-01-04 10:47:56,326 results/csl-daily_s2g\ckpts\best.ckpt does not exist
+2026-01-04 10:47:56,327 Evaluate on dev set
+2026-01-04 10:47:57,502 Total #=79
+2026-01-04 10:48:00,439 {'recognition': {'beam_size': 5}}
+2026-01-04 10:48:00,439 Evaluation epoch=0 validation examples #=1077
+2026-04-15 13:57:11,012 Train S3D backbone from scratch
+2026-04-15 13:57:11,054 Train S3D backbone from scratch
+2026-04-15 13:57:12,485 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-04-15 13:57:13,481 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-04-15 13:57:13,824 results/csl-daily_s2g\ckpts\best.ckpt does not exist
+2026-04-15 13:57:13,824 Evaluate on dev set
+2026-04-15 13:57:15,480 Total #=79
+2026-04-15 13:57:19,364 {'recognition': {'beam_size': 5}}
+2026-04-15 13:57:19,364 Evaluation epoch=0 validation examples #=1077
+2026-04-15 14:31:49,508 Train S3D backbone from scratch
+2026-04-15 14:31:49,550 Train S3D backbone from scratch
+2026-04-15 14:31:50,884 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-04-15 14:31:52,613 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-04-15 14:31:52,952 results/csl-daily_s2g\ckpts\best.ckpt does not exist
+2026-04-15 14:31:52,952 Evaluate on dev set
+2026-04-15 14:31:54,738 Total #=79
+2026-04-15 14:31:59,737 {'recognition': {'beam_size': 5}}
+2026-04-15 14:31:59,738 Evaluation epoch=0 validation examples #=1077
+2026-04-15 14:32:44,633 Train S3D backbone from scratch
+2026-04-15 14:32:44,668 Train S3D backbone from scratch
+2026-04-15 14:32:45,570 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-04-15 14:32:46,228 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-04-15 14:32:46,521 results/csl-daily_s2g\ckpts\best.ckpt does not exist
+2026-04-15 14:32:46,521 Evaluate on dev set
+2026-04-15 14:32:47,960 Total #=79
+2026-04-15 14:32:52,065 {'recognition': {'beam_size': 5}}
+2026-04-15 14:32:52,065 Evaluation epoch=0 validation examples #=1077
+2026-04-15 16:02:30,359 Train S3D backbone from scratch
+2026-04-15 16:02:30,401 Train S3D backbone from scratch
+2026-04-15 16:02:31,893 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-04-15 16:02:32,979 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-04-15 16:02:36,696 Load model ckpt from results/csl-daily_s2g\ckpts\best.ckpt
+2026-04-15 16:02:36,696 Evaluate on dev set
+2026-04-15 16:02:38,606 Total #=79
+2026-04-15 16:02:42,986 {'recognition': {'beam_size': 5}}
+2026-04-15 16:02:42,986 Evaluation epoch=0 validation examples #=1077
+2026-04-15 19:06:35,320 Train S3D backbone from scratch
+2026-04-15 19:06:35,359 Train S3D backbone from scratch
+2026-04-15 19:06:36,546 Load visual_backbone_twostream.rgb_stream and visual_head for rgb from results/csl-daily_video/ckpts/best.ckpt
+2026-04-15 19:06:37,170 Load visual_backbone_twostream.pose_stream and visual_head for pose from results/csl-daily_keypoint/ckpts/best.ckpt
+2026-04-15 19:06:38,184 Load model ckpt from results/csl-daily_s2g\ckpts\best.ckpt
+2026-04-15 19:06:38,184 Evaluate on dev set
+2026-04-15 19:06:39,675 Total #=79
+2026-04-15 19:06:43,270 {'recognition': {'beam_size': 5}}
+2026-04-15 19:06:43,270 Evaluation epoch=0 validation examples #=1077
